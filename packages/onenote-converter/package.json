@@ -12,7 +12,7 @@
   },
   "main": "./pkg/onenote_converter.js",
   "scripts": {
-    "build": "node ./build.js --profile=release",
+    "build": "node init && node ./build.js --profile=release",
     "buildDev": "node ./build.js --profile=dev"
   },
   "devDependencies": {
